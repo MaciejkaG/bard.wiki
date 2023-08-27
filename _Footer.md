@@ -1,0 +1,1 @@
+Thanks for using and supporting Bard! If you encountered any typos or misconceptions in any article, please open an issue with the orange 'wiki problem report' label.
