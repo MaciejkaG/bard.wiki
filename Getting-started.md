@@ -29,9 +29,9 @@ Sometimes, if you're using a VPS or some other type of cloud hosting to run Bard
 If you're not experiencing an error, you may still want to use their API as it is overall more reliable and we really recommend that as it is more kind to Genius, because we're not scraping. Either way you can follow the guide below to quickly configure your Genius API client.
 
 ### Create a Genius Developer API client
-Go to [this URL](https://genius.com/api-clients/new), log in, enter anything in App name and App URL fields (literally neither of them will have any impact on how your app will function).
+Go to [this URL](https://genius.com/api-clients/new), log in, enter anything in App name and App URL fields (literally neither of them will have any impact on how your app will function).<br>
 ![genius-create-app](https://github.com/codebois-dev/bard/assets/68497547/cdd94f8a-311d-43df-9c5f-d6f686bb74e5)<br>
-Now you should see your app clients' management page. Under the client you just created, click on 'Generate access token'.
+Now you should see your app clients' management page. Under the client you just created, click on 'Generate access token'.<br>
 ![generate-access-token](https://github.com/codebois-dev/bard/assets/68497547/41c67a16-65fe-45e3-893b-7d103c095ebf)<br>
 Now a text box should appear instead of the button, click on the text box and copy the token in it.
 
