@@ -26,7 +26,7 @@ REDIRECT=http://localhost:5555 # You should put your server address without '/' 
 ## Use Genius' official API instead of scraping
 Sometimes, if you're using a VPS or some other type of cloud hosting to run Bard, Genius will ask for captcha to ensure that Bard is human... The problem is it isn't and bard will throw an error, which is why we need to fix it. By default Bard will scrape the lyrics directly, sometimes however Genius detects it and as any other service it hates scrapers so it tries to verify your humanity. In order to still fetch lyrics properly, we need to use their official API for developers. It might sound complicated but it's actually just 3 minutes to configure.
 
-If you're not experiencing an error, you may still want to use their API as it is overall more reliable and we really recommend that as it is more kind to Genius, because we're not scraping. Either way you can follow the guide below to quickly configure your Genius API client.
+If you're not experiencing an error, you may still want to use their API as it is overall more reliable and we really recommend that as it is more kind to Genius, because we're not scraping. If you just want to quickly enjoy music with your friends, you can skip this part. Either way you can follow the guide below to quickly configure your Genius API client.
 
 ### Create a Genius Developer API client
 Go to [this URL](https://genius.com/api-clients/new), log in, enter anything in App name and App URL fields (literally neither of them will have any impact on how your app will function).<br>
@@ -42,4 +42,5 @@ GENIUS_ACCESS_TOKEN=PASTE_YOUR_COPIED_TOKEN_HERE
 ```
 Of course remember to replace the placeholder text with the token you just copied.
 
+## Conclusion
 Now that you have configured the bot. I recommend you adding [[your own language|Languages and localisation guide]] or your own [[custom dashboard themes|Custom dashboard themes]], both don't require coding knowledge!
