@@ -17,7 +17,7 @@ BOT_CLIENT_ID=YOUR_BOT_ID_HERE
 GUILD_ID=YOUR_SERVER_ID_HERE
 LANGUAGE=en_GB # Default: en_GB, pl_PL
 
-DP_FORCE_YTDL_MOD="play-dl" # For compatibility purposes, don't modify
+DP_FORCE_YTDL_MOD="ytdl-core" # For compatibility purposes, don't modify
 
 # Dashboard server configuration
 PORT=5555 # You can put anything you want here, if you have access to port 80, use it as it is the main port used by web browsers
